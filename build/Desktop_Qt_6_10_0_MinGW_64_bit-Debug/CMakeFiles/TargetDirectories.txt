@@ -1,0 +1,12 @@
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/src/CMakeFiles/DroneTelemetrySim.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/src/CMakeFiles/edit_cache.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/src/CMakeFiles/rebuild_cache.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/src/CMakeFiles/DroneTelemetrySim_autogen_timestamp_deps.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/src/CMakeFiles/DroneTelemetrySim_autogen.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/tests/CMakeFiles/sim_tests.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/tests/CMakeFiles/edit_cache.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/tests/CMakeFiles/rebuild_cache.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/tests/CMakeFiles/sim_tests_autogen_timestamp_deps.dir
+C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/tests/CMakeFiles/sim_tests_autogen.dir

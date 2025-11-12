@@ -1,0 +1,137 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "src",
+					"jsonFile" : "directory-src-Debug-c94b7c2814d5a21df52c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				},
+				{
+					"build" : "tests",
+					"jsonFile" : "directory-tests-Debug-70e4927a02b591d5c1f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "DroneTelemetrySim",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "DroneTelemetrySim::@145eef247bfb46b6828c",
+					"jsonFile" : "target-DroneTelemetrySim-Debug-e6f71346992e940a6cab.json",
+					"name" : "DroneTelemetrySim",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "DroneTelemetrySim_autogen::@145eef247bfb46b6828c",
+					"jsonFile" : "target-DroneTelemetrySim_autogen-Debug-42784f3bae577e39cbd9.json",
+					"name" : "DroneTelemetrySim_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "DroneTelemetrySim_autogen_timestamp_deps::@145eef247bfb46b6828c",
+					"jsonFile" : "target-DroneTelemetrySim_autogen_timestamp_deps-Debug-7fb6e75799b35abbbcf9.json",
+					"name" : "DroneTelemetrySim_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "sim_tests::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-sim_tests-Debug-8972d68a6c558549f682.json",
+					"name" : "sim_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "sim_tests_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-sim_tests_autogen-Debug-6fbd62c84fb1cfc6a4c0.json",
+					"name" : "sim_tests_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "sim_tests_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-sim_tests_autogen_timestamp_deps-Debug-9d74eb9ddbb9ab4dc262.json",
+					"name" : "sim_tests_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug",
+		"source" : "C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

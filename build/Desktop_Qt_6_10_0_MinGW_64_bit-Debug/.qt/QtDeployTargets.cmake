@@ -1,0 +1,6 @@
+set(__QT_DEPLOY_TARGET_DroneTelemetrySim_FILE C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/src/DroneTelemetrySim.exe)
+set(__QT_DEPLOY_TARGET_DroneTelemetrySim_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_DroneTelemetrySim_RUNTIME_DLLS C:/Qt/6.10.0/mingw_64/bin/Qt6Widgets.dll;C:/Qt/6.10.0/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.10.0/mingw_64/bin/Qt6Core.dll)
+set(__QT_DEPLOY_TARGET_sim_tests_FILE C:/Users/PRINCE/OneDrive/Desktop/Qt-Drone-Telemetry-Sim/qt-drone-telemetry-sim/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/tests/sim_tests.exe)
+set(__QT_DEPLOY_TARGET_sim_tests_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_sim_tests_RUNTIME_DLLS C:/Qt/6.10.0/mingw_64/bin/Qt6Test.dll;C:/Qt/6.10.0/mingw_64/bin/Qt6Core.dll)
