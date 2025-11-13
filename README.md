@@ -1,31 +1,27 @@
 # Real-Time Drone Telemetry Simulator (Single Drone Version)
 
 Qt Widgets desktop app that simulates and displays real-time telemetry for a **single drone**.
-The app is modular, multithreaded, uses a 500 ms update cadence, and showcases several classic design patterns.
+The app is modular, multithreaded, uses a 500 ms update and showcases several  design patterns.
 
-https://github.com/yourname/qt-drone-telemetry-sim
 
-> Tested with Qt 6.5+ and CMake 3.16+ on Linux. Should work similarly on Windows/macOS with a Qt 6 toolchain.
+>
 
 ## Build & Run (CMake)
 
 ```bash
-# Configure
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+#Open the build directoy and run command in linux 
 
-# Build all (app + tests)
-cmake --build build -j
+cmake -DCMAKE_PREFIX_PATH="/opt/Qt/6.9.1/gcc_64/lib/cmake" -B build -S ..
 
-# Run the app
-./build/src/DroneTelemetrySim
+#then run the next command 
 
-# Run tests
-ctest --test-dir build/tests -V
+cmake --build build
+
 ```
 
 If Qt is not found, ensure your environment is set (e.g. `source ~/Qt/6.5.0/gcc_64/bin/qt-env.sh` or use your platform's Qt setup).
 
-## What you get
+
 
 - **Telemetry shown in the GUI** (updated every 500 ms):
   - Drone ID
@@ -38,7 +34,7 @@ If Qt is not found, ensure your environment is set (e.g. `source ~/Qt/6.5.0/gcc_
 - **Toggle** to “Simulate Failure”:
   - Drops GPS fix status
   - Rapidly reduces battery
-- **Strategy selector**: choose different movement behaviors (Hovering, Random Walk)
+-   choose different movement behaviors (Hovering, Random Walk)
 - **Start/Stop** simulation
 - **Threaded worker** ensures the UI stays responsive
 - **Centralized file logger** (`app.log`)
@@ -57,7 +53,7 @@ If Qt is not found, ensure your environment is set (e.g. `source ~/Qt/6.5.0/gcc_
 ### 3) Strategy – Different drone movement behaviors
 - `MovementStrategy` interface with `step(Telemetry&, bool failure)`.
 - Implementations:
-  - `HoverStrategy`: minimal drift, slow battery drain.
+  - `HoverStrategy`:  slow battery drain.
   - `RandomWalkStrategy`: randomized heading/speed within limits.
 - Files: `src/Simulator.h`, `src/Strategies.*`
 
@@ -65,27 +61,6 @@ If Qt is not found, ensure your environment is set (e.g. `source ~/Qt/6.5.0/gcc_
 - `Logger::instance()` returns a thread-safe singleton writing to `app.log` and forwarding to `qDebug()`.
 - Files: `src/Logger.*`
 
-## Architecture Overview
-
-```
-+----------------+     signal: telemetryUpdated     +-------------+
-|  SimulatorWorker|  ------------------------------> |  MainWindow |
-|  (QThread +     |                                 |  (labels,   |
-|   QTimer 500 ms)|    setTelemetry()                |  controls)  |
-+--------+------- +                                 +------+------ +
-         |   uses Strategy via Factory                      ^
-         |                                                  |
-    step(Telemetry&)                                        |
-         v                                                  |
-  +------+-------------------+                              |
-  |  MovementStrategy        |                              |
-  |  (Hover/RandomWalk)      |                              |
-  +--------------------------+                              |
-               ^                                           |
-               | updates                                   |
-         +-----+----+                                      |
-         | DroneModel| -- emits telemetryUpdated ----------+
-         +---------- +
 
 Logger (Singleton) logs events from UI and worker threads.
 ```
@@ -102,8 +77,6 @@ Located under `tests/` using `Qt::Test`:
 
 ## Notes
 
-- The simulation uses small geographic deltas computed from speed and heading; no geodesic library required.
+- The simulation uses small geographic deltas computed from speed and heading; 
 - Update cadence is fixed at **500 ms** via `QTimer` in the worker thread.
 - Thread-safety: model is owned by GUI; worker emits signals with immutable `Telemetry` copies. Updates are dispatched to the GUI thread by Qt's queued connections.
-
-MIT License.
